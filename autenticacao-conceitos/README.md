@@ -1,13 +1,5 @@
-# Autenticacao Conceitos
+# Autenticação: conceitos
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Autenticar é responder “quem é você?”. Autorizar é responder “o que você pode fazer?”. Misturar as duas coisas gera muita confusão.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Vamos discutir login, sessão, token e senha sem guardar senha em texto puro. Nenhum exemplo daqui deve usar senha real de aluno.
