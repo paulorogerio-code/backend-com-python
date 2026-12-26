@@ -1,13 +1,5 @@
-# Validacao Dados
+# Validação de dados
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Um sistema não pode confiar em tudo que recebe. Campo vazio, número negativo, texto no lugar de idade: cedo ou tarde alguém digita errado, às vezes de propósito.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Nesta atividade, liste os erros possíveis antes de programar. Só depois escreva as validações. A ordem importa porque programar sem pensar nos casos estranhos costuma deixar buraco.
