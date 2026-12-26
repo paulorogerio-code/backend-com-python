@@ -1,13 +1,5 @@
-# Api Tarefas
+# API de tarefas
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Leia o `app.py` inteiro antes de mexer. Ele é curto justamente para você conseguir acompanhar o caminho de uma tarefa: entra, é validada, fica guardada e depois aparece na listagem.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Alteração sugerida: impeça cadastrar tarefa sem título e mostre uma mensagem clara. Depois tente cadastrar duas tarefas iguais e decida se isso deve ser permitido.
